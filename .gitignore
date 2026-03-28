@@ -1,0 +1,10 @@
+# Dossier HDFS simulé
+hdfs/
+
+# Données Docker
+__pycache__/
+*.pyc
+
+# Fichiers système
+.DS_Store
+Thumbs.db

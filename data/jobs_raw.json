@@ -1,0 +1,802 @@
+[
+  {
+    "titre": "Senior Python Developer",
+    "entreprise": "Payne, Roberts and Davis",
+    "lieu": "Stewartbury, AA",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/senior-python-developer-0.html"
+  },
+  {
+    "titre": "Energy engineer",
+    "entreprise": "Vasquez-Davidson",
+    "lieu": "Christopherville, AA",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/energy-engineer-1.html"
+  },
+  {
+    "titre": "Legal executive",
+    "entreprise": "Jackson, Chambers and Levy",
+    "lieu": "Port Ericaburgh, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/legal-executive-2.html"
+  },
+  {
+    "titre": "Fitness centre manager",
+    "entreprise": "Savage-Bradley",
+    "lieu": "East Seanview, AP",
+    "date": "2021-04-08",
+    "categorie": "Management",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/fitness-centre-manager-3.html"
+  },
+  {
+    "titre": "Product manager",
+    "entreprise": "Ramirez Inc",
+    "lieu": "North Jamieview, AP",
+    "date": "2021-04-08",
+    "categorie": "Management",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/product-manager-4.html"
+  },
+  {
+    "titre": "Medical technical officer",
+    "entreprise": "Rogers-Yates",
+    "lieu": "Davidville, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/medical-technical-officer-5.html"
+  },
+  {
+    "titre": "Physiological scientist",
+    "entreprise": "Kramer-Klein",
+    "lieu": "South Christopher, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/physiological-scientist-6.html"
+  },
+  {
+    "titre": "Textile designer",
+    "entreprise": "Meyers-Johnson",
+    "lieu": "Port Jonathan, AE",
+    "date": "2021-04-08",
+    "categorie": "Design",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/textile-designer-7.html"
+  },
+  {
+    "titre": "Television floor manager",
+    "entreprise": "Hughes-Williams",
+    "lieu": "Osbornetown, AE",
+    "date": "2021-04-08",
+    "categorie": "Management",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/television-floor-manager-8.html"
+  },
+  {
+    "titre": "Waste management officer",
+    "entreprise": "Jones, Williams and Villa",
+    "lieu": "Scotttown, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/waste-management-officer-9.html"
+  },
+  {
+    "titre": "Software Engineer (Python)",
+    "entreprise": "Garcia PLC",
+    "lieu": "Ericberg, AE",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/software-engineer-python-10.html"
+  },
+  {
+    "titre": "Interpreter",
+    "entreprise": "Gregory and Sons",
+    "lieu": "Ramireztown, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/interpreter-11.html"
+  },
+  {
+    "titre": "Architect",
+    "entreprise": "Clark, Garcia and Sosa",
+    "lieu": "Figueroaview, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/architect-12.html"
+  },
+  {
+    "titre": "Meteorologist",
+    "entreprise": "Bush PLC",
+    "lieu": "Kelseystad, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/meteorologist-13.html"
+  },
+  {
+    "titre": "Audiological scientist",
+    "entreprise": "Salazar-Meyers",
+    "lieu": "Williamsburgh, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/audiological-scientist-14.html"
+  },
+  {
+    "titre": "English as a second language teacher",
+    "entreprise": "Parker, Murphy and Brooks",
+    "lieu": "Mitchellburgh, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/english-as-a-second-language-teacher-15.html"
+  },
+  {
+    "titre": "Surgeon",
+    "entreprise": "Cruz-Brown",
+    "lieu": "West Jessicabury, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/surgeon-16.html"
+  },
+  {
+    "titre": "Equities trader",
+    "entreprise": "Macdonald-Ferguson",
+    "lieu": "Maloneshire, AE",
+    "date": "2021-04-08",
+    "categorie": "Design",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/equities-trader-17.html"
+  },
+  {
+    "titre": "Newspaper journalist",
+    "entreprise": "Williams, Peterson and Rojas",
+    "lieu": "Johnsonton, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/newspaper-journalist-18.html"
+  },
+  {
+    "titre": "Materials engineer",
+    "entreprise": "Smith and Sons",
+    "lieu": "South Davidtown, AP",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/materials-engineer-19.html"
+  },
+  {
+    "titre": "Python Programmer (Entry-Level)",
+    "entreprise": "Moss, Duncan and Allen",
+    "lieu": "Port Sara, AE",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/python-programmer-entry-level-20.html"
+  },
+  {
+    "titre": "Product/process development scientist",
+    "entreprise": "Gomez-Carroll",
+    "lieu": "Marktown, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/product-process-development-scientist-21.html"
+  },
+  {
+    "titre": "Scientist, research (maths)",
+    "entreprise": "Manning, Welch and Herring",
+    "lieu": "Laurenland, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/scientist-research-maths-22.html"
+  },
+  {
+    "titre": "Ecologist",
+    "entreprise": "Lee, Gutierrez and Brown",
+    "lieu": "Lauraton, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/ecologist-23.html"
+  },
+  {
+    "titre": "Materials engineer",
+    "entreprise": "Davis, Serrano and Cook",
+    "lieu": "South Tammyberg, AP",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/materials-engineer-24.html"
+  },
+  {
+    "titre": "Historic buildings inspector/conservation officer",
+    "entreprise": "Smith LLC",
+    "lieu": "North Brandonville, AP",
+    "date": "2021-04-08",
+    "categorie": "Design",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/historic-buildings-inspector-conservation-officer-25.html"
+  },
+  {
+    "titre": "Data scientist",
+    "entreprise": "Thomas Group",
+    "lieu": "Port Robertfurt, AA",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/data-scientist-26.html"
+  },
+  {
+    "titre": "Psychiatrist",
+    "entreprise": "Silva-King",
+    "lieu": "Burnettbury, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/psychiatrist-27.html"
+  },
+  {
+    "titre": "Structural engineer",
+    "entreprise": "Pierce-Long",
+    "lieu": "Herbertside, AA",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/structural-engineer-28.html"
+  },
+  {
+    "titre": "Immigration officer",
+    "entreprise": "Walker-Simpson",
+    "lieu": "Christopherport, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/immigration-officer-29.html"
+  },
+  {
+    "titre": "Python Programmer (Entry-Level)",
+    "entreprise": "Cooper and Sons",
+    "lieu": "West Victor, AE",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/python-programmer-entry-level-30.html"
+  },
+  {
+    "titre": "Neurosurgeon",
+    "entreprise": "Donovan, Gonzalez and Figueroa",
+    "lieu": "Port Aaron, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/neurosurgeon-31.html"
+  },
+  {
+    "titre": "Broadcast engineer",
+    "entreprise": "Morgan, Butler and Bennett",
+    "lieu": "Loribury, AA",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/broadcast-engineer-32.html"
+  },
+  {
+    "titre": "Make",
+    "entreprise": "Snyder-Lee",
+    "lieu": "Angelastad, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/make-33.html"
+  },
+  {
+    "titre": "Nurse, adult",
+    "entreprise": "Harris PLC",
+    "lieu": "Larrytown, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/nurse-adult-34.html"
+  },
+  {
+    "titre": "Air broker",
+    "entreprise": "Washington PLC",
+    "lieu": "West Colin, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/air-broker-35.html"
+  },
+  {
+    "titre": "Editor, film/video",
+    "entreprise": "Brown, Price and Campbell",
+    "lieu": "West Stephanie, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/editor-film-video-36.html"
+  },
+  {
+    "titre": "Production assistant, radio",
+    "entreprise": "Mcgee PLC",
+    "lieu": "Laurentown, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/production-assistant-radio-37.html"
+  },
+  {
+    "titre": "Engineer, communications",
+    "entreprise": "Dixon Inc",
+    "lieu": "Wrightberg, AP",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/engineer-communications-38.html"
+  },
+  {
+    "titre": "Sales executive",
+    "entreprise": "Thompson, Sheppard and Ward",
+    "lieu": "Alberttown, AE",
+    "date": "2021-04-08",
+    "categorie": "Marketing & Ventes",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/sales-executive-39.html"
+  },
+  {
+    "titre": "Software Developer (Python)",
+    "entreprise": "Adams-Brewer",
+    "lieu": "Brockburgh, AE",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/software-developer-python-40.html"
+  },
+  {
+    "titre": "Futures trader",
+    "entreprise": "Schneider-Brady",
+    "lieu": "North Jason, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/futures-trader-41.html"
+  },
+  {
+    "titre": "Tour manager",
+    "entreprise": "Gonzales-Frank",
+    "lieu": "Arnoldhaven, AE",
+    "date": "2021-04-08",
+    "categorie": "Management",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/tour-manager-42.html"
+  },
+  {
+    "titre": "Cytogeneticist",
+    "entreprise": "Smith-Wong",
+    "lieu": "Lake Destiny, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/cytogeneticist-43.html"
+  },
+  {
+    "titre": "Designer, multimedia",
+    "entreprise": "Pierce-Herrera",
+    "lieu": "South Timothyburgh, AP",
+    "date": "2021-04-08",
+    "categorie": "Design",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/designer-multimedia-44.html"
+  },
+  {
+    "titre": "Trade union research officer",
+    "entreprise": "Aguilar, Rivera and Quinn",
+    "lieu": "New Jimmyton, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/trade-union-research-officer-45.html"
+  },
+  {
+    "titre": "Chemist, analytical",
+    "entreprise": "Lowe, Barnes and Thomas",
+    "lieu": "New Lucasbury, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/chemist-analytical-46.html"
+  },
+  {
+    "titre": "Programmer, multimedia",
+    "entreprise": "Lewis, Gonzalez and Vasquez",
+    "lieu": "Port Cory, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/programmer-multimedia-47.html"
+  },
+  {
+    "titre": "Engineer, broadcasting (operations)",
+    "entreprise": "Taylor PLC",
+    "lieu": "Gileston, AA",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/engineer-broadcasting-operations-48.html"
+  },
+  {
+    "titre": "Teacher, primary school",
+    "entreprise": "Oliver, Jones and Ramirez",
+    "lieu": "Cindyshire, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/teacher-primary-school-49.html"
+  },
+  {
+    "titre": "Python Developer",
+    "entreprise": "Rivera and Sons",
+    "lieu": "East Michaelfort, AA",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/python-developer-50.html"
+  },
+  {
+    "titre": "Manufacturing systems engineer",
+    "entreprise": "Garcia PLC",
+    "lieu": "Joybury, AE",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/manufacturing-systems-engineer-51.html"
+  },
+  {
+    "titre": "Producer, television/film/video",
+    "entreprise": "Johnson, Wells and Kramer",
+    "lieu": "Emmatown, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/producer-television-film-video-52.html"
+  },
+  {
+    "titre": "Scientist, forensic",
+    "entreprise": "Gonzalez LLC",
+    "lieu": "Colehaven, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/scientist-forensic-53.html"
+  },
+  {
+    "titre": "Bonds trader",
+    "entreprise": "Morgan, White and Macdonald",
+    "lieu": "Port Coryton, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/bonds-trader-54.html"
+  },
+  {
+    "titre": "Editorial assistant",
+    "entreprise": "Robinson-Fitzpatrick",
+    "lieu": "Amyborough, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/editorial-assistant-55.html"
+  },
+  {
+    "titre": "Photographer",
+    "entreprise": "Waters, Wilson and Hoover",
+    "lieu": "Reynoldsville, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/photographer-56.html"
+  },
+  {
+    "titre": "Retail banker",
+    "entreprise": "Hill LLC",
+    "lieu": "Port Billy, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/retail-banker-57.html"
+  },
+  {
+    "titre": "Jewellery designer",
+    "entreprise": "Li-Gregory",
+    "lieu": "Adamburgh, AA",
+    "date": "2021-04-08",
+    "categorie": "Design",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/jewellery-designer-58.html"
+  },
+  {
+    "titre": "Ophthalmologist",
+    "entreprise": "Fisher, Ryan and Coleman",
+    "lieu": "Wilsonmouth, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/ophthalmologist-59.html"
+  },
+  {
+    "titre": "Back-End Web Developer (Python, Django)",
+    "entreprise": "Stewart-Alexander",
+    "lieu": "South Kimberly, AA",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/back-end-web-developer-python-django-60.html"
+  },
+  {
+    "titre": "Licensed conveyancer",
+    "entreprise": "Abbott and Sons",
+    "lieu": "Benjaminland, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/licensed-conveyancer-61.html"
+  },
+  {
+    "titre": "Futures trader",
+    "entreprise": "Bryant, Santana and Davenport",
+    "lieu": "Zacharyport, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/futures-trader-62.html"
+  },
+  {
+    "titre": "Counselling psychologist",
+    "entreprise": "Smith PLC",
+    "lieu": "Port Devonville, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/counselling-psychologist-63.html"
+  },
+  {
+    "titre": "Insurance underwriter",
+    "entreprise": "Patterson-Singh",
+    "lieu": "East Thomas, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/insurance-underwriter-64.html"
+  },
+  {
+    "titre": "Engineer, automotive",
+    "entreprise": "Martinez-Berry",
+    "lieu": "New Jeffrey, AP",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/engineer-automotive-65.html"
+  },
+  {
+    "titre": "Producer, radio",
+    "entreprise": "May, Taylor and Fisher",
+    "lieu": "Davidside, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/producer-radio-66.html"
+  },
+  {
+    "titre": "Dispensing optician",
+    "entreprise": "Bailey, Owen and Thompson",
+    "lieu": "Jamesville, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/dispensing-optician-67.html"
+  },
+  {
+    "titre": "Designer, fashion/clothing",
+    "entreprise": "Vasquez Ltd",
+    "lieu": "New Kelly, AP",
+    "date": "2021-04-08",
+    "categorie": "Design",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/designer-fashion-clothing-68.html"
+  },
+  {
+    "titre": "Chartered loss adjuster",
+    "entreprise": "Leblanc LLC",
+    "lieu": "Lake Antonio, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/chartered-loss-adjuster-69.html"
+  },
+  {
+    "titre": "Back-End Web Developer (Python, Django)",
+    "entreprise": "Jackson, Ali and Mckee",
+    "lieu": "New Elizabethside, AA",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/back-end-web-developer-python-django-70.html"
+  },
+  {
+    "titre": "Forest/woodland manager",
+    "entreprise": "Blankenship, Knight and Powell",
+    "lieu": "Millsbury, AE",
+    "date": "2021-04-08",
+    "categorie": "Management",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/forest-woodland-manager-71.html"
+  },
+  {
+    "titre": "Clinical cytogeneticist",
+    "entreprise": "Patton, Haynes and Jones",
+    "lieu": "Lloydton, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/clinical-cytogeneticist-72.html"
+  },
+  {
+    "titre": "Print production planner",
+    "entreprise": "Wood Inc",
+    "lieu": "Port Jeremy, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/print-production-planner-73.html"
+  },
+  {
+    "titre": "Systems developer",
+    "entreprise": "Collins Group",
+    "lieu": "New Elizabethtown, AA",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/systems-developer-74.html"
+  },
+  {
+    "titre": "Graphic designer",
+    "entreprise": "Flores-Nelson",
+    "lieu": "Charlesstad, AE",
+    "date": "2021-04-08",
+    "categorie": "Design",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/graphic-designer-75.html"
+  },
+  {
+    "titre": "Writer",
+    "entreprise": "Mitchell, Jones and Olson",
+    "lieu": "Josephbury, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/writer-76.html"
+  },
+  {
+    "titre": "Field seismologist",
+    "entreprise": "Howard Group",
+    "lieu": "Seanfurt, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/field-seismologist-77.html"
+  },
+  {
+    "titre": "Chief Strategy Officer",
+    "entreprise": "Kramer-Edwards",
+    "lieu": "Williambury, AA",
+    "date": "2021-04-08",
+    "categorie": "Management",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/chief-strategy-officer-78.html"
+  },
+  {
+    "titre": "Air cabin crew",
+    "entreprise": "Berry-Houston",
+    "lieu": "South Jorgeside, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/air-cabin-crew-79.html"
+  },
+  {
+    "titre": "Python Programmer (Entry-Level)",
+    "entreprise": "Mathews Inc",
+    "lieu": "Robertborough, AP",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/python-programmer-entry-level-80.html"
+  },
+  {
+    "titre": "Warden/ranger",
+    "entreprise": "Riley-Johnson",
+    "lieu": "South Saratown, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/warden-ranger-81.html"
+  },
+  {
+    "titre": "Sports therapist",
+    "entreprise": "Spencer and Sons",
+    "lieu": "Hullview, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/sports-therapist-82.html"
+  },
+  {
+    "titre": "Arts development officer",
+    "entreprise": "Camacho-Sanchez",
+    "lieu": "Philipland, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/arts-development-officer-83.html"
+  },
+  {
+    "titre": "Printmaker",
+    "entreprise": "Oliver and Sons",
+    "lieu": "North Patty, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/printmaker-84.html"
+  },
+  {
+    "titre": "Health and safety adviser",
+    "entreprise": "Eaton PLC",
+    "lieu": "North Stephen, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/health-and-safety-adviser-85.html"
+  },
+  {
+    "titre": "Manufacturing systems engineer",
+    "entreprise": "Stanley-Frederick",
+    "lieu": "Stevensland, AP",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/manufacturing-systems-engineer-86.html"
+  },
+  {
+    "titre": "Programmer, applications",
+    "entreprise": "Bradley LLC",
+    "lieu": "Reyesstad, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/programmer-applications-87.html"
+  },
+  {
+    "titre": "Medical physicist",
+    "entreprise": "Parker, Goodwin and Zavala",
+    "lieu": "Bellberg, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/medical-physicist-88.html"
+  },
+  {
+    "titre": "Media planner",
+    "entreprise": "Kim-Miles",
+    "lieu": "North Johnland, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/media-planner-89.html"
+  },
+  {
+    "titre": "Software Developer (Python)",
+    "entreprise": "Moreno-Rodriguez",
+    "lieu": "Martinezburgh, AE",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/software-developer-python-90.html"
+  },
+  {
+    "titre": "Surveyor, land/geomatics",
+    "entreprise": "Brown-Ortiz",
+    "lieu": "Joshuatown, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/surveyor-land-geomatics-91.html"
+  },
+  {
+    "titre": "Legal executive",
+    "entreprise": "Hartman PLC",
+    "lieu": "West Ericstad, AA",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/legal-executive-92.html"
+  },
+  {
+    "titre": "Librarian, academic",
+    "entreprise": "Brooks Inc",
+    "lieu": "Tuckertown, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/librarian-academic-93.html"
+  },
+  {
+    "titre": "Barrister",
+    "entreprise": "Washington-Castillo",
+    "lieu": "Perezton, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/barrister-94.html"
+  },
+  {
+    "titre": "Museum/gallery exhibitions officer",
+    "entreprise": "Nguyen, Yoder and Petty",
+    "lieu": "Lake Abigail, AE",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/museum-gallery-exhibitions-officer-95.html"
+  },
+  {
+    "titre": "Radiographer, diagnostic",
+    "entreprise": "Holder LLC",
+    "lieu": "Jacobshire, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/radiographer-diagnostic-96.html"
+  },
+  {
+    "titre": "Database administrator",
+    "entreprise": "Yates-Ferguson",
+    "lieu": "Port Susan, AE",
+    "date": "2021-04-08",
+    "categorie": "Tech & Informatique",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/database-administrator-97.html"
+  },
+  {
+    "titre": "Furniture designer",
+    "entreprise": "Ortega-Lawrence",
+    "lieu": "North Tiffany, AA",
+    "date": "2021-04-08",
+    "categorie": "Design",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/furniture-designer-98.html"
+  },
+  {
+    "titre": "Ship broker",
+    "entreprise": "Fuentes, Walls and Castro",
+    "lieu": "Michelleville, AP",
+    "date": "2021-04-08",
+    "categorie": "Autre",
+    "lien": "https://realpython.github.io/fake-jobs/jobs/ship-broker-99.html"
+  }
+]
